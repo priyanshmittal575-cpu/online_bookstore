@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Corner Bookshop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <h1>Campus Corner Bookshop</h1>
+      <p>Semester textbooks & reference guides for engineering students</p>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+    <!-- Books Section -->
+    <section class="books-section">
+      <h2>Available Books</h2>
+      <div class="books-grid" id="booksGrid">
+        
+        <article class="book-card">
+          <img src="https://covers.openlibrary.org/b/isbn/9780131103627-M.jpg" alt="The C Programming Language">
+          <h3>The C Programming Language</h3>
+          <p class="author">By Brian W. Kernighan & Dennis Ritchie</p>
+          <p class="price">₹450</p>
+          <button class="add-btn" onclick="addToCart('The C Programming Language', 450)">Add to Cart</button>
+        </article>
+
+        <article class="book-card">
+          <img src="https://covers.openlibrary.org/b/isbn/9780131989245-M.jpg" alt="Digital Design">
+          <h3>Digital Design (5th Edition)</h3>
+          <p class="author">By M. Morris Mano</p>
+          <p class="price">₹620</p>
+          <button class="add-btn" onclick="addToCart('Digital Design (5th Edition)', 620)">Add to Cart</button>
+        </article>
+
+        <article class="book-card">
+          <img src="https://covers.openlibrary.org/b/isbn/9780470458365-M.jpg" alt="Advanced Engineering Mathematics">
+          <h3>Advanced Engineering Mathematics</h3>
+          <p class="author">By Erwin Kreyszig</p>
+          <p class="price">₹780</p>
+          <button class="add-btn" onclick="addToCart('Advanced Engineering Mathematics', 780)">Add to Cart</button>
+        </article>
+
+        <article class="book-card">
+          <img src="https://covers.openlibrary.org/b/isbn/9780262033848-M.jpg" alt="Introduction to Algorithms">
+          <h3>Introduction to Algorithms</h3>
+          <p class="author">By Thomas H. Cormen</p>
+          <p class="price">₹890</p>
+          <button class="add-btn" onclick="addToCart('Introduction to Algorithms', 890)">Add to Cart</button>
+        </article>
+
+        <article class="book-card">
+          <img src="https://covers.openlibrary.org/b/isbn/9780132350884-M.jpg" alt="Clean Code">
+          <h3>Clean Code</h3>
+          <p class="author">By Robert C. Martin</p>
+          <p class="price">₹540</p>
+          <button class="add-btn" onclick="addToCart('Clean Code', 540)">Add to Cart</button>
+        </article>
+
+        <article class="book-card">
+          <img src="https://covers.openlibrary.org/b/isbn/9780321563842-M.jpg" alt="The C++ Programming Language">
+          <h3>The C++ Programming Language</h3>
+          <p class="author">By Bjarne Stroustrup</p>
+          <p class="price">₹710</p>
+          <button class="add-btn" onclick="addToCart('The C++ Programming Language', 710)">Add to Cart</button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Shopping Cart Section -->
+    <aside class="cart-section">
+      <h2>Your Shopping List</h2>
+      <ul id="cartList" class="cart-list">
+        <li class="empty-msg">No books added yet.</li>
+      </ul>
+
+      <div class="cart-footer">
+        <p class="total-row">Total Price: <strong>₹<span id="totalPrice">0</span></strong></p>
+        <button class="clear-btn" onclick="clearCart()">Clear Cart</button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
